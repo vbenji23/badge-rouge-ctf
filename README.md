@@ -7,7 +7,7 @@ Ici, aucun site web à attaquer : tu affrontes des **badges, des serrures, des c
 
 ## Jouer
 
-- En ligne : activer GitHub Pages sur la branche `main` (dossier racine), puis ouvrir `https://vbenji23.github.io/badge-rouge-ctf/`
+- En ligne : activer GitHub Pages sur la branche `main` (dossier racine), puis ouvrir `site est en ligne sur https://vbenji23.github.io/badge-rouge-ctf/
 - En local : ouvrir `index.html` dans un navigateur, sans serveur ni installation.
 
 ## Le parcours
