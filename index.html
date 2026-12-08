@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badge Rouge — Intrusion physique chez Orsalis Biotech</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="badge-icon" aria-hidden="true"></span>
+    <div>
+      <h1>BADGE ROUGE</h1>
+      <p class="sub">Audit red team physique · Orsalis Biotech · nuit du 8 décembre</p>
+    </div>
+  </div>
+  <div class="hud">
+    <div class="hud-item">
+      <span class="hud-label">Heure</span>
+      <span id="clock" class="hud-value mono">18:50</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">Drapeaux</span>
+      <span id="score" class="hud-value mono">0 / 18</span>
+    </div>
+    <div class="hud-item susp">
+      <span class="hud-label">Suspicion</span>
+      <div class="gauge" role="meter" aria-valuemin="0" aria-valuemax="100" id="gauge">
+        <div class="gauge-fill" id="gauge-fill"></div>
+      </div>
+      <span id="susp-val" class="hud-value mono">0 %</span>
+    </div>
+    <button class="btn ghost" id="btn-report">Rapport d'audit</button>
+    <button class="btn ghost" id="btn-reset" title="Effacer la progression">↺</button>
+  </div>
+</header>
+
+<main class="layout">
+  <nav class="building" aria-label="Plan du bâtiment">
+    <h2>Plan du site</h2>
+    <div id="floors"></div>
+    <div class="legend">
+      <span><i class="dot locked"></i> verrouillé</span>
+      <span><i class="dot open"></i> accessible</span>
+      <span><i class="dot done"></i> terminé</span>
+    </div>
+  </nav>
+  <section class="zone" id="zone" aria-live="polite"></section>
+</main>
+
+<div class="modal hidden" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="modal-close" id="modal-close" aria-label="Fermer">×</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast"></div>
+
+<script src="sha256.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
